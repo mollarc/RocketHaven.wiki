@@ -1,6 +1,6 @@
-Get the map [here](https://github.com/mollarc/RocketHaven/releases/tag/V1.0.0)
+#Get the map [here](https://github.com/mollarc/RocketHaven/releases/tag/V1.0.0)
 
-Check out the video showcase [here](https://youtu.be/OrDiVwdP6WM)
+#Video Showcase
 
 [![OrDiVwdP6WM](https://img.youtube.com/vi/OrDiVwdP6WM/0.jpg)](https://www.youtube.com/watch?v=OrDiVwdP6WM)
 
